@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Systems research papers by Arjun Ankad on GPU attention and distributed sorting.">
+  <title>Research Papers | Arjun Ankad</title>
+  <style>
+    :root { color-scheme: light; font: 100%/1.6 system-ui, sans-serif; color: #192538; background: #f4f7fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(100% - 2.5rem, 48rem); margin: 0 auto; padding: clamp(3rem, 10vw, 7rem) 0; }
+    header { border-top: 4px solid #1c5261; padding: 1.5rem 0 2rem; }
+    header p { color: #315b67; font-weight: 600; margin: 0; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.18; }
+    h1 { font-size: clamp(2.65rem, 8vw, 4.5rem); margin: .35rem 0 0; letter-spacing: -.045em; }
+    article { border-top: 1px solid #bccbd3; padding: 1.65rem 0 1.85rem; }
+    article:last-child { border-bottom: 1px solid #bccbd3; }
+    h2 { font-size: clamp(1.35rem, 4vw, 1.8rem); margin: 0; }
+    article p { margin: .65rem 0 1rem; color: #405066; }
+    a { color: #145468; font-weight: 650; text-underline-offset: .22em; padding-block: .25em; }
+    a:hover { color: #102e45; }
+    a:focus-visible { outline: 2px solid #145468; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p>Arjun Ankad</p>
+      <h1>Research papers</h1>
+    </header>
+    <article>
+      <h2>KV-Cache Page Placement in GPU Decode Attention: Controlled Layouts and Allocator Replay</h2>
+      <p>Controlled GPU measurements of how KV-cache slot assignments affect attention latency, with a replay of FIFO allocation.</p>
+      <a href="papers/kv-cache-placement-report.pdf" aria-label="Read KV-Cache Page Placement in GPU Decode Attention (PDF)">Read paper (PDF)</a>
+    </article>
+    <article>
+      <h2>Optimization Interactions in MPI Sorting: Input Structure, Scaling, and Resource Cost</h2>
+      <p>A 1,038-run MPI study of when sorting optimizations improve performance, how they interact, and what they cost in allocated core-time.</p>
+      <a href="papers/ensemble-sorting-study.pdf" aria-label="Read Optimization Interactions in MPI Sorting (PDF)">Read paper (PDF)</a>
+    </article>
+  </main>
+</body>
+</html>
